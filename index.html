@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>INFINITY| Tu Próxima Aventura</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">INFINITY AIR<span></span></div>
+            <div class="search-box">
+                <input type="text" id="inputBusqueda" placeholder="¿A dónde quieres ir?" onkeyup="buscarProducto()">
+            </div>
+            <ul>
+                <li><a href="#" onclick="mostrarTodos()">Inicio</a></li>
+                <li><a href="#" onclick="filtrar('Playa')">Playa</a></li>
+                <li><a href="#" onclick="filtrar('Montaña')">Montaña</a></li>
+            </ul>
+        </nav>
+    </header>
+<main>
+    <div class="slider-container">
+        <div class="slide active" style="background-image: url('img/parches.png');">
+            <div class="slider-overlay">
+                <h1>DESCUBRE TU <span>PRÓXIMO DESTINO</span></h1>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="section-title">Planes Disponibles</h2>
+
+    <div class="planes-container">
+        <div id="grid-productos" class="grid-viajes">
+            </div>
+    </div>
+</main>
+
+<footer>
+    <h2 class="footer-title">Comunícate con nosotros</h2>
+    
+    <div class="social-icons">
+        <a href="https://wa.me/573205019109" target="_blank" class="icon"><i class="fab fa-whatsapp"></i></a>
+        <a href="mailto:tomasmunoz0195@politecnicomayor.edu.co" class="icon"><i class="fas fa-envelope"></i></a>
+    </div>
+    <p>&copy; 2026 INFINITY AIR</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<div class="carrito">
+  🛒 <span class="carrito-count">0</span>
+
+  <div id="contenedor-carrito">
+    <table id="lista-carrito">
+      <tbody></tbody>
+    </table>
+    <p id="total-carrito">Total: $0</p>
+  </div>
+</div>

@@ -1,0 +1,358 @@
+.btn-reserva {
+    background: #ff7675;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-reserva:hover {
+    background: #d63031;
+    transform: scale(1.02);
+}
+
+.grid-viajes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+header {
+    background: #fff;
+    padding: 15px 5%;
+    border-bottom: 3px solid #00a8ff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.search-box input {
+    padding: 8px;
+    border: 1px solid #00a8ff;
+    border-radius: 20px;
+    outline: none;
+}
+
+.grid-viajes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px 5%;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.slider-container {
+    height: 400px;
+    background-color: #2c3e50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: #fff;
+    padding: 20px 0;
+    border-bottom: 3px solid #00a8ff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00a8ff;
+}
+
+.search-box input {
+    padding: 10px 15px;
+    border: 2px solid #00a8ff;
+    border-radius: 25px;
+    width: 250px;
+    outline: none;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.slider-container {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+    background-color: #2c3e50;
+}
+
+.slider-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.slider-overlay h1 {
+    color: #fff;
+    font-size: 48px;
+    text-align: center;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.slider-overlay h1 span {
+    color: #00a8ff;
+}
+
+.grid-viajes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 50px 0;
+}
+
+.card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.search-box {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.search-box input {
+    width: 350px; 
+    padding: 10px 20px;
+    border: 2px solid #00a8ff;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+    box-shadow: 0 0 10px rgba(0, 168, 255, 0.3);
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; 
+    border-bottom: 2px solid #f0f0f0;
+}
+
+
+.slide {
+    width: 100%;
+    height: 100%;
+    
+
+    background-image: url('img/parches.png'); 
+
+    
+    background-size: cover;
+
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider-container {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+    background-color: #2c3e50;
+}
+
+
+.social-icons {
+    display: flex;
+    justify-content: center; 
+    gap: 25px;               
+    margin: 20px 0;         
+}
+
+.social-icons .icon {
+    font-size: 40px;         
+    color: #00a8ff;          
+    transition: transform 0.3s ease; 
+    text-decoration: none;
+}
+
+
+.social-icons .icon:hover {
+    transform: scale(1.2);  
+    color: #0077b6;          
+}
+
+.footer-title {
+    color: #333;           
+    font-size: 24px;       
+    margin-bottom: 10px;   
+    font-weight: bold;
+    text-align: center;    
+    text-transform: uppercase; 
+}
+
+
+footer {
+    padding: 40px 0;
+    text-align: center;
+}
+
+
+.section-title, .footer-title {
+    color: #333;
+    font-size: 28px;
+    text-align: center;
+    margin: 40px 0 20px 0;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+.social-icons .icon {
+    font-size: 45px;
+    color: #00a8ff;
+    margin: 0 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons .icon:hover {
+    color: #0077b6;
+    transform: scale(1.1);
+}
+
+.carrito {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    cursor: pointer;
+    font-size: 18px;
+    z-index: 2000;
+}
+
+.carrito-count {
+    background: red;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+#contenedor-carrito {
+    position: absolute;
+    top: 30px;
+    right: 0;
+    width: 260px;
+    background: white;
+    border: 1px solid #ccc;
+    padding: 10px;
+    display: none;
+}
+
+#lista-carrito td {
+    padding: 5px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.eliminar {
+    color: red;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#total-carrito {
+    text-align: right;
+    font-weight: bold;
+    margin-top: 5px;
+}
